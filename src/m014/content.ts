@@ -35,4 +35,4 @@ export const GIFTS: Record<GiftId, { title: string; line: string }> = {
 };
 export const BLANK_LETTER = "Had el war9a mazelt bidha… testanna Hazem yekteb fiha.";
 export const DEFAULT_MOTIF = "Kol warda t7eb wa9tha bech t7el.";
-export const SUNRISE_LINE = "Kol 3am w enti 7ayya b5ir ya Ghada.";
+export const SUNRISE_LINE = "Kol 3am w enti 7ayya b5ir ya Oumaymaa.";

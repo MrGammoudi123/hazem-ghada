@@ -574,9 +574,9 @@ export function UpgradesModal({
   );
 }
 
-/* ----------------------------------------------------- Personal Surprise Letter for Ghada */
+/* ----------------------------------------------------- Personal Surprise Letter for Oumaymaa */
 
-export function GhadaNoteModal({ onClose }: { onClose: () => void }) {
+export function OumaymaaNoteModal({ onClose }: { onClose: () => void }) {
   return (
     <Modal title={T.bookshop.noteTitle} icon="note" onClose={onClose}>
       <article

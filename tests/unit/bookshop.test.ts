@@ -98,7 +98,7 @@ describe("M008 bookshop rules, economy & NPC lifecycle", () => {
     }
   });
 
-  it("plays a full cooperative Ghada -> Hazem order lifecycle and unlocks an upgrade", () => {
+  it("plays a full cooperative Oumaymaa -> Hazem order lifecycle and unlocks an upgrade", () => {
     const t0 = 1_700_000_000_000;
     const state = emptyBookshop(t0);
     expect(state.customers.length).toBe(1);
@@ -110,21 +110,21 @@ describe("M008 bookshop rules, economy & NPC lifecycle", () => {
     const vis = npcVisual(c, t0 + 10_500);
     expect(inGallery(vis)).toBe(true);
 
-    // Ghada welcomes customer
+    // Oumaymaa welcomes customer
     expect(applyBookshop(state, { type: "welcome", customerId: c.id }, { role: "guest", now: t0 + 11_000 }).ok).toBe(true);
     expect(c.welcomed).toBe(true);
 
-    // Ghada picks up requested item(s)
+    // Oumaymaa picks up requested item(s)
     for (const item of c.items) {
       expect(applyBookshop(state, { type: "pick", item }, { role: "guest", now: t0 + 12_000 }).ok).toBe(true);
     }
     expect(state.hands.guest?.items).toEqual(c.items);
 
-    // Ghada wraps at desk if requested
+    // Oumaymaa wraps at desk if requested
     expect(applyBookshop(state, { type: "wrap", bow: "rose" }, { role: "guest", now: t0 + 13_000 }).ok).toBe(true);
     expect(state.hands.guest?.wrapped).toBe(true);
 
-    // Ghada drops parcel on counter for Hazem
+    // Oumaymaa drops parcel on counter for Hazem
     expect(applyBookshop(state, { type: "serve", customerId: c.id }, { role: "guest", now: t0 + 14_000 }).ok).toBe(true);
     expect(c.phase).toBe("at_register");
     expect(state.hands.guest).toBeNull();
@@ -164,11 +164,11 @@ describe("M008 bookshop rules, economy & NPC lifecycle", () => {
     const bad = applyBookshop(state, { type: "serve", customerId: c.id }, { role: "guest", now: t0 + 10_600 });
     expect(bad.ok).toBe(false);
 
-    // Clear hand and verify AI Ghada welcomes waiting customer
+    // Clear hand and verify AI Oumaymaa welcomes waiting customer
     applyBookshop(state, { type: "drop_hand" }, { role: "guest", now: t0 + 10_700 });
-    const ghadaGoal = aiBookshopGoal(state, "guest", t0 + 10_800);
-    expect(ghadaGoal?.action?.type).toBe("welcome");
-    expect(inGallery(ghadaGoal!.target)).toBe(true);
+    const oumaymaaGoal = aiBookshopGoal(state, "guest", t0 + 10_800);
+    expect(oumaymaaGoal?.action?.type).toBe("welcome");
+    expect(inGallery(oumaymaaGoal!.target)).toBe(true);
 
     // AI Hazem always stays near the brass register
     const hazemGoal = aiBookshopGoal(state, "host", t0 + 10_800);
@@ -176,7 +176,7 @@ describe("M008 bookshop rules, economy & NPC lifecycle", () => {
     expect(galleryCollides(hazemGoal!.target)).toBe(false);
   });
 
-  it("pets Biscuit the shop cat and records opening Ghada's keepsake letter", () => {
+  it("pets Biscuit the shop cat and records opening Oumaymaa's keepsake letter", () => {
     const t0 = 1_700_000_000_000;
     const state = emptyBookshop(t0);
     expect(applyBookshop(state, { type: "pet_cat" }, { role: "guest", now: t0 + 500 }).ok).toBe(true);

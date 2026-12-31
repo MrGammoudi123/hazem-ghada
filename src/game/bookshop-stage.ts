@@ -1,5 +1,5 @@
 /**
- * Living in-world Phaser stage for Ghada's Bookshop & Stationery Store.
+ * Living in-world Phaser stage for Oumaymaa's Bookshop & Stationery Store.
  * Renders animated NPC customers, floating pixel order bubbles, carried items, wrapped parcels on
  * the marble counter, brass cash register state, shop cat Biscuit, dust motes, door bell, and all
  * 6 unlockable visual upgrades. Zero React re-renders inside the loop.
@@ -77,7 +77,7 @@ export class BookshopStage {
       bunting: add(scene.add.image(GALLERY.x, 2, "up-bunting").setOrigin(0).setDepth(8920).setVisible(false)),
     };
 
-    // --- Carried item sprites floating above Ghada & Hazem's hands
+    // --- Carried item sprites floating above Oumaymaa & Hazem's hands
     this.handIcons = {
       host: add(scene.add.image(0, 0, "item-novel").setOrigin(0.5, 1).setDepth(9600).setVisible(false)),
       guest: add(scene.add.image(0, 0, "item-novel").setOrigin(0.5, 1).setDepth(9600).setVisible(false)),
@@ -284,7 +284,7 @@ export class BookshopStage {
       if (p) img.setTexture(itemTexture(p));
     });
 
-    // Carried item sprites floating above Ghada & Hazem!
+    // Carried item sprites floating above Oumaymaa & Hazem!
     (["host", "guest"] as const).forEach((role) => {
       const hand: CarriedBundle | null = view.hands[role];
       const pl = players[role];

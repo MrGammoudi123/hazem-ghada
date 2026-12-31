@@ -85,7 +85,7 @@ Names, buttons and system messages are English. What you say to each other stays
 
 ## Review it
 
-- **Isolated demo:** `/rehearsal-preview` — no account, no database, nothing saved. The panel plays any reaction, *Play all*, lets Ghada invite you, or makes her say no. `?react=kiss` starts one directly, `?place=pier` changes the place.
+- **Isolated demo:** `/rehearsal-preview` — no account, no database, nothing saved. The panel plays any reaction, *Play all*, lets Oumaymaa invite you, or makes her say no. `?react=kiss` starts one directly, `?place=pier` changes the place.
 - **Both screens at once:** `/rehearsal-preview?duo` — two independent frames, one demo server. Click into a side to control it.
 - The demo exists only in Deploy Previews and explicit review builds (`SWY_VISUAL_PREVIEW=true`). A normal production build answers 404.
 
@@ -104,5 +104,5 @@ Open a pull request; Netlify builds its Deploy Preview with the demo enabled. No
 ## Known limits
 
 - Both characters have the same height; "taller" is acted (he bows, she goes on tiptoe).
-- Whoever *asks* plays the giver, the comforter and the joke teller. In hug, kiss and dance, Hazem and Ghada keep their own parts whoever asked.
+- Whoever *asks* plays the giver, the comforter and the joke teller. In hug, kiss and dance, Hazem and Oumaymaa keep their own parts whoever asked.
 - The server trusts reported positions between two known people, as before; only shared poses are checked.

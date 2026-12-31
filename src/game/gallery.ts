@@ -1,4 +1,4 @@
-// Shared geometry: Ghada's Bookshop & Stationery Store (formerly the Castle Library).
+// Shared geometry: Oumaymaa's Bookshop & Stationery Store (formerly the Castle Library).
 // Disjoint coordinate region from the island and other rooms.
 export const GALLERY = { x: 1024, y: 0, w: 368, h: 248 } as const;
 export const GALLERY_DOOR = { x: 568, y: 120 } as const;
@@ -20,7 +20,7 @@ export type BookshopSpotId =
   | "register-drop"
   | "register"
   | "upgrades"
-  | "ghada-note"
+  | "oumaymaa-note"
   | "shop-cat"
   | "book";
 export type GalleryAction = "enter" | "exit" | FrameId | BookshopSpotId;
@@ -43,7 +43,7 @@ export const SHOP_SPOTS: readonly { id: BookshopSpotId; x: number; y: number; r:
   { id: "shelf-journal", x: GALLERY.x + 46, y: 190, r: 24 },
   { id: "stationery", x: GALLERY.x + 114, y: 150, r: 24 },
   { id: "wrap-desk", x: GALLERY.x + 162, y: 150, r: 24 },
-  { id: "ghada-note", x: GALLERY.x + 136, y: 100, r: 16 },
+  { id: "oumaymaa-note", x: GALLERY.x + 136, y: 100, r: 16 },
   { id: "register-drop", x: GALLERY.x + 224, y: 130, r: 24 },
   { id: "register", x: GALLERY.x + 266, y: 78, r: 26 },
   { id: "upgrades", x: GALLERY.x + 322, y: 112, r: 22 },
@@ -51,7 +51,7 @@ export const SHOP_SPOTS: readonly { id: BookshopSpotId; x: number; y: number; r:
   { id: "book", x: GALLERY.x + 326, y: 208, r: 22 },
 ];
 
-/** Default demo starting positions: Ghada welcomes in the aisle, Hazem smiles behind the register. */
+/** Default demo starting positions: Oumaymaa welcomes in the aisle, Hazem smiles behind the register. */
 export const SHOP_DEMO_SPAWN = {
   host: { x: GALLERY.x + 266, y: 80, dir: "down" as const },
   guest: { x: GALLERY.x + 136, y: 164, dir: "right" as const },

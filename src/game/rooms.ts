@@ -14,7 +14,7 @@ export type SpotId =
   | "tree" // island
   | "films" | "popcorn" // cinema
   | "library" | "pizza" | "months" // castle memory frames
-  | BookshopSpotId; // Ghada's bookshop & stationery store
+  | BookshopSpotId; // Oumaymaa's bookshop & stationery store
 export type Seat = { id: string; x: number; y: number; dir: Dir; stand: Point };
 export type Action =
   | { kind: "enter" | "exit"; room: RoomId }

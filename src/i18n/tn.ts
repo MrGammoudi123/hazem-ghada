@@ -3,7 +3,7 @@
  *
  * Conventions: 3 = ع, 7 = ح, 9 = ق, 5 = خ. Short spoken sentences; French words stay
  * French when that is how people actually say them. System text is neutral and never
- * speaks as if it were Hazem or Ghada. Player names and player-written text are never changed.
+ * speaks as if it were Hazem or Oumaymaa. Player names and player-written text are never changed.
  *
  * Keep the syntax erasable (no enums): the Node browser tests import this file directly.
  */
@@ -61,7 +61,7 @@ export const T = {
     home: { name: "Home", blurb: "Beb azra9, w dhaw dima mech3oul." },
     hill: { name: "Midnight Hill", blurb: "Houni 3am youfa, w wa7ed jdid yabda." },
     pier: { name: "Pier", blurb: "El b7ar 9oddemek, w en njoum fou9ek." },
-    gallery: { name: "Ghada's Bookshop", blurb: "Maktabet Ghada — ktob, wara9, w barcha 7obb." },
+    gallery: { name: "Oumaymaa's Bookshop", blurb: "Maktabet Oumaymaa — ktob, wara9, w barcha 7obb." },
     "cafe-in": { name: "Midnight Café", blurb: "Ri7et 9ahwa w 3jina s5ouna." },
     "home-in": { name: "Home", blurb: "Na77i sabbatek, enti fi darek." },
     "cinema-in": { name: "Cinema", blurb: "Ri7et popcorn, w dhaw 5afif." },
@@ -237,7 +237,7 @@ export const T = {
     controls: "Maktabet el 9asr",
     title: "Dhekreyetna",
     locked: "Msakkra 7atta l noss el lil — el mefta7 yestanna.",
-    enter: "Enter Ghada's Bookshop",
+    enter: "Enter Oumaymaa's Bookshop",
     exit: "Exit to Midnight Hill",
     walk: "9arreb l cadre, wala o5rej mn el 9aws.",
     own: "El cadre yet7all 3andek enti barka.",
@@ -467,9 +467,9 @@ export const T = {
     midnightSoon: "9rib noss el lil — etl3ou lel koudya!",
   },
 
-  /** M008 — Ghada's Bookshop & Stationery Store (English system UI, Tunisian Arabizi story & dialogue). */
+  /** M008 — Oumaymaa's Bookshop & Stationery Store (English system UI, Tunisian Arabizi story & dialogue). */
   bookshop: {
-    title: "Maktabet Ghada",
+    title: "Maktabet Oumaymaa",
     levelBadge: (lv: number) => `Lv ${lv}`,
     servedLabel: (n: number) => `${n} served`,
     open: "Open",
@@ -523,11 +523,11 @@ export const T = {
     ownedBadge: "Unlocked",
     noFunds: "Keep serving orders to earn more dinars.",
     boughtToast: (name: string) => `Unlocked ${name}!`,
-    noteOpen: "Read Ghada's letter",
-    noteTitle: "Ila Ghada · Surprise",
+    noteOpen: "Read Oumaymaa's letter",
+    noteTitle: "Ila Oumaymaa · Surprise",
     noteSign: "— Dima m3ak, Hazem ❤️",
     noteLines: [
-      "Ya Ghada,",
+      "Ya Oumaymaa,",
       "El blasa hedhi 3maltha bech tal9ay fiha chweya ra7et bel w far7a.",
       "Netmanna njam3ou barcha dhekrayet behyin fi hal jzira, nhar b nhar.",
       "Kol 3am w enti 7ayya b5ir. N7ebek w netmannalek sna behya. ❤️",
@@ -557,11 +557,11 @@ export const T = {
       tipNote: "Wrap for bonus tip",
     },
     demo: {
-      badge: "Demo · Ghada & Hazem",
+      badge: "Demo · Oumaymaa & Hazem",
       shortBadge: "Demo",
       duoShort: "Duo",
       playAs: "Play as",
-      ghadaBtn: "Ghada (Owner)",
+      oumaymaaBtn: "Oumaymaa (Owner)",
       hazemBtn: "Hazem (Cashier)",
       duoBtn: "Two players side by side",
       inviteGuest: "Spawn customer",

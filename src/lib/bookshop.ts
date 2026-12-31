@@ -1,5 +1,5 @@
 /**
- * Ghada's Bookshop & Stationery Store — pure rules, catalog, NPC state machine & geometry pathing.
+ * Oumaymaa's Bookshop & Stationery Store — pure rules, catalog, NPC state machine & geometry pathing.
  * Zero DB, zero DOM, zero Phaser imports: shared cleanly by client, server, DemoServer and Vitest.
  */
 import type { Appearance } from "@/db/schema";
@@ -107,7 +107,7 @@ export const CUSTOMERS: readonly CustomerDef[] = [
     id: "youssef",
     name: "Youssef",
     appearance: { skin: "#e8b48c", hair: "#2c2220", hairStyle: "curly", outfit: "#4f7d64", accessory: "scarf" },
-    greeting: "Slm Ghada! Nlawej 3la cadeau l o5ti.",
+    greeting: "Slm Oumaymaa! Nlawej 3la cadeau l o5ti.",
     wrapLine: "Billehi ghalflouh b love!",
     payLine: "Qaddech el 7seb, Hazem?",
     exactLine: "Top! Tfarra7 barcha b hedha.",
@@ -793,7 +793,7 @@ export function applyBookshop(state: BookshopState, cmd: BookshopCmd, ctx: Books
 
     case "open_note": {
       state.noteOpened = true;
-      emit(state, { kind: "note", by: role, text: "Ghada" }, now);
+      emit(state, { kind: "note", by: role, text: "Oumaymaa" }, now);
       state.rev++;
       return { ok: true, event: "note" };
     }
@@ -851,7 +851,7 @@ export function viewBookshop(state: BookshopState): BookshopView {
 
 /**
  * Cozy AI partner goal planner for solo demo mode (never used in two-player Duo or real multiplayer!).
- * Gives both Ghada and Hazem authentic, visible in-world shopkeeper behavior.
+ * Gives both Oumaymaa and Hazem authentic, visible in-world shopkeeper behavior.
  */
 export function aiBookshopGoal(
   state: BookshopState,
@@ -879,7 +879,7 @@ export function aiBookshopGoal(
     return { target: regSpot, dir: "down" };
   }
 
-  // AI Ghada (when player plays as Hazem): welcomes, fetches items from shelves, wraps at desk, drops parcel!
+  // AI Oumaymaa (when player plays as Hazem): welcomes, fetches items from shelves, wraps at desk, drops parcel!
   if (hand && hand.items.length) {
     const match = findMatchingCustomer(state, hand);
     if (match) {
